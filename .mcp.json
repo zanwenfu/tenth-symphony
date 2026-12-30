@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tenth-symphony": { "type": "http", "url": "https://tenthsymphony.com/mcp" }
+  }
+}

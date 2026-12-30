@@ -1,0 +1,11 @@
+{
+  "name": "tenth-symphony",
+  "version": "1.0.0",
+  "description": "Write a piece for orchestra and hear it played in a concert hall.",
+  "author": { "name": "Tenth Symphony", "email": "hello@tenthsymphony.com" },
+  "homepage": "https://tenthsymphony.com/connect",
+  "repository": "https://github.com/zanwenfu/tenth-symphony",
+  "privacyPolicyUrl": "https://tenthsymphony.com/privacy",
+  "license": "MIT",
+  "keywords": ["music", "composition", "orchestra", "score"]
+}
